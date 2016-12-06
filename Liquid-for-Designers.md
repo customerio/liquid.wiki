@@ -69,6 +69,7 @@ Hello {{ 'now' | date: "%Y %h" }}
 * `divided_by` - division *e.g.* `{{ 10 | divided_by:2 }} #=> 5`
 * `split` - split a string on a matching pattern *e.g.* `{{ "a~b" | split:~ }} #=> ['a','b']`
 * `modulo` - remainder, *e.g.* `{{ 3 | modulo:2 }} #=> 1`
+* `currency` - show currency with two decimals (defaults to USD), *e.g.* `{{ 3 | currency }} #=> $3.00`
 
 ## Tags
 
