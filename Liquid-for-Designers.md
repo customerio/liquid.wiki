@@ -70,6 +70,8 @@ Hello {{ 'now' | date: "%Y %h" }}
 * `split` - split a string on a matching pattern *e.g.* `{{ "a~b" | split:~ }} #=> ['a','b']`
 * `modulo` - remainder, *e.g.* `{{ 3 | modulo:2 }} #=> 1`
 * `currency` - show currency with two decimals (defaults to USD), *e.g.* `{{ 3 | currency }} #=> $3.00`
+* `to_json` - ouputs the json representation of the input *e.g.* `{{ customer | to_json }}` will send all your customer data into a JSON variable
+* `random` - generates a random number *e.g.* {% random NUM %} will generate a random number between 0 and NUM
 
 ## Tags
 
@@ -84,6 +86,13 @@ Tags are used for the logic in your template. Here is a list of currently suppor
 * **if** - Standard if/else block
 * **raw** - temporarily disable tag processing to avoid syntax conflicts.
 * **unless** - Mirror of if statement
+
+### Customer.io-specific tags 
+
+* `layout` refer to your email layout specifically, either `{{layout.id}}` or `{{layout.name}}` (id, name)
+* `campaign` gets campaign-specific information, using `{{campaign.id}}`, `{{campaign.name}}`, `{{campaign.type}}`
+* `message` gets message-specific information, using `{{message.id}}`, `{{message.name}}`, `{{message.type}}`, or `{{message.subject}}`
+* `event.timestamp` returns the UNIX timestamp for when a particular event was performed. 
 
 ### Comments
 
