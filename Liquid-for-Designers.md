@@ -89,7 +89,7 @@ Tags are used for the logic in your template. Here is a list of currently suppor
 
 ### Customer.io-specific tags 
 
-* `layout` refer to your email layout specifically, either `{{layout.id}}` or `{{layout.name}}` (id, name)
+* `layout` refer to your email layout specifically, either `{{layout.id}}` or `{{layout.name}}`
 * `campaign` gets campaign-specific information, using `{{campaign.id}}`, `{{campaign.name}}`, `{{campaign.type}}`
 * `message` gets message-specific information, using `{{message.id}}`, `{{message.name}}`, `{{message.type}}`, or `{{message.subject}}`
 * `event.timestamp` returns the UNIX timestamp for when a particular event was performed. 
